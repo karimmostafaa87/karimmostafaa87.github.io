@@ -1,1 +1,8 @@
-.well-known/assetlinks.json
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.karimmostafaa87.dawaok",
+    "sha256_cert_fingerprints": ["DD:C3:21:4C:4E:86:57:CC:2C:AA:A2:05:A5:10:2F:AF:B7:45:9D:DA:15:C0:CF:6D:D6:74:9E:06:F4:91:25:11"]
+  }
+}]
